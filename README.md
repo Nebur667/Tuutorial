@@ -178,7 +178,7 @@ Special thanks to the volunteers who preserve this remarkable piece of Dutch ind
 
 © 2026 Monumentenstichting Baet & Borgh. All rights reserved, as stated in the simulator.
 
-No separate `LICENSE` file was present when this README was prepared. Public availability of the repository does not itself grant permission to reuse, modify, redistribute or commercially exploit the software or its assets. Obtain permission from the relevant rights holders where required. Logos, illustrations and other third-party materials may be subject to separate rights.
+The software is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), matching the licensing model of SimTuti. Noncommercial use, modification and redistribution are permitted subject to the license terms, including its provisions for qualifying institutions. Commercial use outside the permitted purposes requires separate permission from the rights holder. Logos and third-party materials may be subject to separate rights. The full license text governs.
 
 ## Visit the real De Tuut
 
