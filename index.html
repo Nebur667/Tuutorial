@@ -1357,8 +1357,8 @@ const KGCM2_PER_BAR=1.019716213;
 const WORK_PRESSURE_BAR=12/KGCM2_PER_BAR;
 const WARNING_PRESSURE_BAR=15/KGCM2_PER_BAR;
 const EXPLOSION_PRESSURE_BAR=18/KGCM2_PER_BAR;
-const EXPERT_PRESSURE_RESPONSE=1.3;
-const EXPERT_LEVEL_RESPONSE=1.5;
+const EXPERT_PRESSURE_RESPONSE=1.5;
+const EXPERT_LEVEL_RESPONSE=1.75;
 function expertResponse(before,after,factor,min,max){return Math.max(min,Math.min(max,before+(after-before)*factor));}
 
 // Ooievaars: 1200 actieve simulatietikken zonder stoken met geplaatste schoorsteen.
@@ -1635,7 +1635,7 @@ function tick(){
    temp=mixFeedwaterTemperature(temp,waterBeforeFeed,feedAdded,feedTemperature);
    pressure=saturationPressure(temp);
  }
- // v240: scale the net nominal cycle only in Expert; do not compound feed cooling.
+ // v241: scale the net nominal cycle only in Expert; do not compound feed cooling.
  if(gameMode===2){
    level=expertResponse(levelBeforeSteamCycle,level,EXPERT_LEVEL_RESPONSE,0,100);
    pressure=expertResponse(pressureBeforeCycle,pressure,EXPERT_PRESSURE_RESPONSE,0,EXPLOSION_PRESSURE_BAR+.5);
@@ -2084,7 +2084,7 @@ document.addEventListener('keydown',autoSoundStart,{capture:true});
 <img id="aboutTuutorialLogo" alt="Tuutorial logo">
 <h2 id="aboutTuutorialTitle">Over de Tuutorial</h2>
 <p id="aboutTuutorialPurpose">De Tuutorial is bedoeld voor educatieve en demonstratiedoeleinden ten behoeve van Stoomgemaal de Tuut in Appeltern. De simulator is bedacht en ontwikkeld door Ruben C.J. Smit in 2026 met hulp van alle vrijwilligers van De Tuut.</p>
-<p id="aboutTuutorialVersion">Versie 240 · Release: 5 december 2026</p>
+<p id="aboutTuutorialVersion">Versie 241 · Release: 5 december 2026</p>
 <p id="aboutTuutorialCopyright">© 2026 Monumentenstichting Baet & Borgh. Alle rechten voorbehouden.</p>
 </div></div><script>
 (function(){
